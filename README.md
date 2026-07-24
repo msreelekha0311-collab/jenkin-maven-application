@@ -1,1 +1,1 @@
-# jenkin-maven-application
+Run: mvn clean package
